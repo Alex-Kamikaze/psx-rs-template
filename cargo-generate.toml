@@ -1,0 +1,7 @@
+[template]
+cargo_generate_version = ">=0.18.0"
+init = false
+ignore = ["target", "README.md"]
+
+[placeholders]
+emulator = { type = "string", prompt = "Which emulator do you want to use to run PSX app?", choices = ["Mednafen", "PCSX-Reloaded", "None"], default = "Mednafen" }

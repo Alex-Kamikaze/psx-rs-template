@@ -1,0 +1,10 @@
+[target.mipsel-sony-psx]
+
+{%- case emulator %}
+  {%- when "Mednafen" %}
+    runner = "mednafen"
+  {%- when "PCSX-Reloaded" %}
+    runner = ["pcsx-redux", "-stdout", "-run", "-loadexe"]
+{%- endcase %}
+
+# vim: ft=toml
